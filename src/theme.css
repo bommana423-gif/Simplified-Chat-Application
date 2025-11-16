@@ -1,0 +1,32 @@
+/* Light mode (default) */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  transition: all 0.3s ease;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Top-right toggle button */
+.theme-toggle {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  background: #eaeaea;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+  z-index: 9999;
+}
+
+body.dark-mode .theme-toggle {
+  background: #333;
+  color: white;
+}
